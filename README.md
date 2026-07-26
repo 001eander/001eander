@@ -5,7 +5,7 @@
 - 🔬 **在做什么**：因子挖掘与评价、机器学习横截面收益预测、LLM Agent 驱动的量化研究自动化
 - 🛠️ **常用**：Python（asyncio / Pandas / Polars / PyTorch / LightGBM）· C++ · ClickHouse · Redis · PostgreSQL
 - 🧪 **代表项目**
-  - [retail-sentiment-alpha](https://github.com/001eander/retail-sentiment-alpha) — EmoA：A 股散户情绪因子，股吧文本 → FinBERT / LLM 情绪打分 → 日频因子 → 十分组多空回测
+  - [EmoA](https://github.com/001eander/EmoA) — A 股散户情绪因子：股吧文本 → FinBERT / LLM 情绪打分 → 日频因子 → 十分组多空回测
   - 市场状态自适应 FT-Transformer — 2010–2025 全 A 股横截面收益预测：约 1156 万样本、五模型统一对比与市场状态消融
   - ACE — WorldQuant BRAIN 平台 Agent 因子挖掘：以“假设–证伪–预算”协议驱动 LLM Agent，76 个研究主题 / 594 次自动回测
   - NewsPaperCrawl — 地级市机关报历史数据采集：Scrapy + Playwright、断点续爬、版面–报道–图片三层入库
